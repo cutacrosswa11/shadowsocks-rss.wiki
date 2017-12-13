@@ -25,33 +25,33 @@ chmod +x shadowsocksR.sh
 
 (密码建议用复杂点的字母组合，图中的密码只是作为演示用)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/1.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/1.png)
 
 按照如下提示，输入想设置的端口（3～4位即可），按回车键进入下一步
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/2.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/2.png)
 
 按照如下提示，选择想设置的加密方式，括号里面是默认的加密方式，想设置默认的话直接按回车键。
 
 这里选择数字 _2_ （和默认一样）的aes-256-cfb的加密方式
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/3.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/3.png)
 
 按照如下提示，选择想设置的协议插件，默然的是origin（支持SS客户端），我们选择SSR客户端的协议插件： _3_
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/4.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/4.png)
 
 按照如下提示，选择想设置的混淆插件，默然的是plain（支持SS客户端）
 
 **注意：有的地区需要把混淆设置成plain才好用。因为混淆不总是有效果，要看各地区的策略的，有时候不混淆（plain）让其看起来像随机数据更好。（2017.12.1最新补充：图中演示的tls 1.2_ticket_auth已失效，会出现断流的情况，可以换用其它的混淆方式，或者不混淆，设置成plain）**
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/5.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/5.png)
 
 按照如下提示，按任意键进行自动部署
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/6.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/6.png)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/7.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/7.png)
 
 上图表示部署成功。
 
@@ -83,51 +83,51 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 bash ssr.sh
 ```
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/8.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/8.png)
 
 如上图出现管理界面后，输入数字1来安装SSR服务端。如果输入1后不能进入下一步，那么请退出xshell，重新连接vps服务器，然后输入快捷管理命令 
  **bash ssr.sh** 再尝试。
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/9.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/9.png)
 
 根据上图提示，依次输入自己想设置的端口和密码 (密码建议用复杂点的字母组合，图中的密码只是作为演示用)，回车键用于确认
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/10.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/10.png)
 
 如上图，选择想设置的加密方式，比如 _10_ ，按回车键确认
 
 接下来是选择协议插件，如下图：
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/11.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/11.png)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/12.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/12.png)
 
 选择并确认后，会出现上图的界面，提示你是否选择兼容原版，这里的原版指的是SS客户端，可以根据需求进行选择，演示选择 _n_
 
 之后进行混淆插件的设置。
 **注意：有的地区需要把混淆设置成plain才好用。因为混淆不总是有效果，要看各地区的策略的，有时候不混淆（plain）让其看起来像随机数据更好。（2017.12.1最新补充：图中演示的tls 1.2_ticket_auth已失效，会出现断流的情况，可以换用其它的混淆方式，或者不混淆，设置成plain）**
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/13.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/13.png)
 
 进行混淆插件的设置后，会依次提示你对设备数、单线程限速和端口总限速进行设置，默认值是不进行限制，个人使用的话，选择默认即可，即直接敲回车键。
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/14.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/14.png)
 
 之后代码就正式自动部署了，到下图所示的位置，提示你下载文件，输入： _y_
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/15.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/15.png)
 
 耐心等待一会，出现下面的界面即部署完成：
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/16.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/16.png)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/17.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/17.png)
 
 根据上图就可以看到自己设置的SSR账号信息，包括IP、端口、密码、加密方式、协议插件、混淆插件。如果之后想修改账号信息，直接输入快捷管理命令： **bash ssr.sh** 进入管理界面，选择相应的数字来进行一键修改。例如：
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/18.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/18.png)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/19.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/19.png)
 
 第2个脚本的演示结束。
 
@@ -155,17 +155,17 @@ chmod +x bbr.sh
 
 复制并粘贴代码后，按回车键确认
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/20.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/20.png)
 
 如下图提示，按任意键继续部署
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/21.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/21.png)
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/22.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/22.png)
 
 部署到上图这个位置的时候，等待3～6分钟
 
-![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/23.png)
+![](https://github.com/cutacrosswa11/wiki/blob/master/image/ssr/23.png)
 
 最后输入_y_重启服务器或者手动输入代码reboot来确保加速生效。
 
