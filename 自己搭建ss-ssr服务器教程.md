@@ -1,4 +1,5 @@
 # 【第1个一键部署ssr代码】
+
 ```
 yum -y install wget
 
@@ -9,9 +10,14 @@ chmod +x shadowsocksR.sh
 ./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
 
 ```
+
 ———————————————————代码分割线————————————————
 
-上面的代码总共有4行（显示5行），复制时要一起复制下来，以下脚本类似。如果要卸载直接输入命令：./shadowsocks-go.sh uninstall
+上面的代码总共有4行（显示5行），复制时要一起复制下来，以下脚本类似。如果要卸载直接输入命令：
+
+```
+./shadowsocks-go.sh uninstall
+```
 
 演示开始：复制代码粘贴到vps服务器里，按回车键，进入部署。
 
@@ -71,11 +77,16 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 ```
 ———————————————————代码分割线————————————————
 
-复制上面的代码到VPS服务器里，安装脚本后，以后只需要运行这个快捷命令就可以出现下图的界面进行设置，快捷管理命令为：**bash ssr.sh**
+复制上面的代码到VPS服务器里，安装脚本后，以后只需要运行这个快捷命令就可以出现下图的界面进行设置，快捷管理命令为：
+
+```
+bash ssr.sh
+```
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/8.png)
 
-如上图出现管理界面后，输入数字1来安装SSR服务端。如果输入1后不能进入下一步，那么请退出xshell，重新连接vps服务器，然后输入快捷管理命令**bash ssr.sh** 再尝试。
+如上图出现管理界面后，输入数字1来安装SSR服务端。如果输入1后不能进入下一步，那么请退出xshell，重新连接vps服务器，然后输入快捷管理命令 
+ **bash ssr.sh** 再尝试。
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/9.png)
 
@@ -83,16 +94,15 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/10.png)
 
-如上图，选择想设置的加密方式，比如_10_，按回车键确认
+如上图，选择想设置的加密方式，比如 _10_ ，按回车键确认
 
 接下来是选择协议插件，如下图：
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/11.png)
 
-
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/12.png)
 
-选择并确认后，会出现上图的界面，提示你是否选择兼容原版，这里的原版指的是SS客户端，可以根据需求进行选择，演示选择n
+选择并确认后，会出现上图的界面，提示你是否选择兼容原版，这里的原版指的是SS客户端，可以根据需求进行选择，演示选择 _n_
 
 之后进行混淆插件的设置。
 **注意：有的地区需要把混淆设置成plain才好用。因为混淆不总是有效果，要看各地区的策略的，有时候不混淆（plain）让其看起来像随机数据更好。（2017.12.1最新补充：图中演示的tls 1.2_ticket_auth已失效，会出现断流的情况，可以换用其它的混淆方式，或者不混淆，设置成plain）**
@@ -103,7 +113,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/14.png)
 
-之后代码就正式自动部署了，到下图所示的位置，提示你下载文件，输入：_y_
+之后代码就正式自动部署了，到下图所示的位置，提示你下载文件，输入： _y_
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/15.png)
 
@@ -111,13 +121,11 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/16.png)
 
-
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/17.png)
 
-根据上图就可以看到自己设置的SSR账号信息，包括IP、端口、密码、加密方式、协议插件、混淆插件。如果之后想修改账号信息，直接输入快捷管理命令：**bash ssr.sh** 进入管理界面，选择相应的数字来进行一键修改。例如：
+根据上图就可以看到自己设置的SSR账号信息，包括IP、端口、密码、加密方式、协议插件、混淆插件。如果之后想修改账号信息，直接输入快捷管理命令： **bash ssr.sh** 进入管理界面，选择相应的数字来进行一键修改。例如：
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/18.png)
-
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/19.png)
 
@@ -130,6 +138,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 按照第二步的步骤，重新连接服务器ip，登录成功后，在命令栏里粘贴以下代码：
 
 【谷歌BBR加速教程】
+
 ```
 yum -y install wget
 
@@ -151,7 +160,6 @@ chmod +x bbr.sh
 如下图提示，按任意键继续部署
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/21.png)
-
 
 ![](https://github.com/cutacrosswa11/wiki-image/blob/master/image/ssr/22.png)
 
